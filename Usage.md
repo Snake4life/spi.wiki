@@ -7,6 +7,6 @@ If you get a SSL error while trying to download the installer file please append
 ###Ubuntu 16.04
 
 Run the following one line command to download the SPI installer file to your Ubuntu server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
-wget https://raw.githubusercontent.com/snake4life/spi/master/spi && bash spi -ubuntu && rm spi 
+`wget https://raw.githubusercontent.com/snake4life/spi/master/spi && bash spi -ubuntu && rm spi `
 
 The SPI installer will do everything by itself. You will only be asked for your desired username and password for the first authorized proxy user.
